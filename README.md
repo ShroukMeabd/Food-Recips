@@ -40,13 +40,7 @@ Database name: `food_recipes`
 Tables: `categories`, `posts`
 Relationship: `posts.category_id` references `categories.id`.
 
-## PHP concepts from the supplied Unit 19 / Unit 20 materials
-- PHP variables, functions, arrays, loops, conditions, include/require.
-- HTML form handling using `$_GET` and `$_POST`, with validation.
-- PDO database connection, `query()`, `prepare()`, `execute()`, and `fetch()`.
-- CRUD actions and sessions for administrator login.
-- Escaping displayed text with `htmlspecialchars()`.
-- Image upload is not required by the guide; current recipe images can be added by URL.
+
 
 ## Important
 Build and test locally using XAMPP. The project guide specifically says not to publish an unprotected administration section online. Capture your own screenshots in `evidence/` after running the site locally.
